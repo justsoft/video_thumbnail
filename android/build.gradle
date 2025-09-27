@@ -22,7 +22,9 @@ rootProject.allprojects {
 apply plugin: 'com.android.library'
 
 android {
-    compileSdkVersion 33
+    namespace 'xyz.justsoft.video_thumbnail'
+
+    compileSdkVersion 36
     namespace 'xyz.justsoft.video_thumbnail'
 
     defaultConfig {
