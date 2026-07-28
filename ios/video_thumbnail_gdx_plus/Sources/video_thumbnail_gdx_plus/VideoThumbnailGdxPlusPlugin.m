@@ -1,8 +1,10 @@
-#import "VideoThumbnailPlugin.h"
+#import "./include/video_thumbnail_gdx_plus/VideoThumbnailGdxPlusPlugin.h"
 #import <AVFoundation/AVFoundation.h>
 #import <UIKit/UIKit.h>
 
-#if __has_include("webp/decode.h") && __has_include("webp/encode.h") && __has_include("webp/demux.h") && __has_include("webp/mux.h")
+#if SWIFT_PACKAGE
+@import libwebp;
+#elif __has_include("webp/decode.h") && __has_include("webp/encode.h") && __has_include("webp/demux.h") && __has_include("webp/mux.h")
 #import "webp/decode.h"
 #import "webp/encode.h"
 #import "webp/demux.h"
@@ -14,12 +16,12 @@
 #import <libwebp/mux.h>
 #endif
 
-@implementation VideoThumbnailPlugin
+@implementation VideoThumbnailGdxPlusPlugin
 + (void)registerWithRegistrar:(NSObject<FlutterPluginRegistrar>*)registrar {
     FlutterMethodChannel* channel = [FlutterMethodChannel
-                                     methodChannelWithName:@"plugins.justsoft.xyz/video_thumbnail"
+                                     methodChannelWithName:@"plugins.gurwinderdevx.com/video_thumbnail_gdx_plus"
                                      binaryMessenger:[registrar messenger]];
-    VideoThumbnailPlugin* instance = [[VideoThumbnailPlugin alloc] init];
+    VideoThumbnailGdxPlusPlugin* instance = [[VideoThumbnailGdxPlusPlugin alloc] init];
     [registrar addMethodCallDelegate:instance channel:channel];
 }
 
@@ -47,7 +49,7 @@
 
         dispatch_async(dispatch_get_global_queue( DISPATCH_QUEUE_PRIORITY_DEFAULT, 0), ^(void){
             //Background Thread
-            result([VideoThumbnailPlugin generateThumbnail:url headers:headers format:format maxHeight:maxh maxWidth:maxw timeMs:timeMs quality:quality]);
+            result([VideoThumbnailGdxPlusPlugin generateThumbnail:url headers:headers format:format maxHeight:maxh maxWidth:maxw timeMs:timeMs quality:quality]);
         });
         
     } else if ([@"file" isEqualToString:call.method]) {
@@ -58,7 +60,7 @@
         dispatch_async(dispatch_get_global_queue( DISPATCH_QUEUE_PRIORITY_DEFAULT, 0), ^(void){
             //Background Thread
            
-            NSData *data = [VideoThumbnailPlugin generateThumbnail:url headers:headers format:format maxHeight:maxh maxWidth:maxw timeMs:timeMs quality:quality];
+            NSData *data = [VideoThumbnailGdxPlusPlugin generateThumbnail:url headers:headers format:format maxHeight:maxh maxWidth:maxw timeMs:timeMs quality:quality];
             NSString *ext = ( (format == 0 ) ? @"jpg" : ( format == 1 ) ? @"png" : @"webp" );
             NSURL *thumbnail = [[url URLByDeletingPathExtension] URLByAppendingPathExtension:ext];
 

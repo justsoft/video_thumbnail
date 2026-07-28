@@ -1,23 +1,24 @@
-name: video_thumbnail_example
-description: Demonstrates how to use the video_thumbnail plugin.
-version: 0.1.7
+name: video_thumbnail_gdx_plus_example
+description: Demonstrates how to use the video_thumbnail_gdx_plus plugin.
+version: 0.1.0
 publish_to: 'none'
 
 environment:
-  sdk: ">=2.5.2 <3.0.0"
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.3.0"
 
 dependencies:
   flutter:
     sdk: flutter
 
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  video_thumbnail_gdx_plus:
+    path: ../
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-  image_picker: '>=0.6.2 <2.0.0'
-  path_provider: ^1.6.0
-  video_thumbnail:
-    path: ../
 
 # For information on the generic Dart part of this file, see the
 # following page: https://www.dartlang.org/tools/pub/pubspec

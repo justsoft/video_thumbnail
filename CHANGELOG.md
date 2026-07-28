@@ -1,3 +1,22 @@
+## 0.5.9
+
+* Add Swift Package Manager support for iOS while retaining CocoaPods compatibility.
+
+## 0.5.8
+
+* Give the fork unique Android and iOS plugin identifiers so it can coexist with the original `video_thumbnail` package without namespace, duplicate-class, or method-channel conflicts.
+
+## 0.5.7
+
+* Fix the README example images on pub.dev by using absolute upstream image URLs.
+
+## 0.5.6+1
+
+* Rename the maintained fork to `video_thumbnail_gdx_plus`.
+* Update package metadata, documentation, imports, example, and iOS podspec for the new package name.
+* Add pub.dev topics, including `gdx`.
+* Increase the Gradle heap limit for compatibility with current Flutter Android builds.
+
 ## 0.5.6
 * Actually add the namespace fix for Android
 * Bump to 0.5.6

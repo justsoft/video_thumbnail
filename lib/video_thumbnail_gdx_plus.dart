@@ -1,13 +1,14 @@
 /// The Flutter plugin for creating thumbnail from video
 ///
-/// To use, import `package:video_thumbnail/video_thumbnail.dart`.
+/// To use, import
+/// `package:video_thumbnail_gdx_plus/video_thumbnail_gdx_plus.dart`.
 ///
 /// See also:
 ///
-///  * [video_thumbnail](https://pub.dev/packages/video_thumbnail)
+///  * [video_thumbnail_gdx_plus](https://pub.dev/packages/video_thumbnail_gdx_plus)
+///  * [Original video_thumbnail project](https://github.com/justsoft/video_thumbnail)
 ///
 import 'dart:async';
-import 'dart:typed_data';
 
 import 'package:flutter/services.dart';
 
@@ -17,7 +18,7 @@ enum ImageFormat { JPEG, PNG, WEBP }
 
 class VideoThumbnail {
   static const MethodChannel _channel =
-      const MethodChannel('plugins.justsoft.xyz/video_thumbnail');
+      const MethodChannel('plugins.gurwinderdevx.com/video_thumbnail_gdx_plus');
 
   /// Generates a thumbnail file under specified thumbnail folder or given full path and name which matches expected ext.
   /// The video can be a local video file, or an URL repreents iOS or Android native supported video format.

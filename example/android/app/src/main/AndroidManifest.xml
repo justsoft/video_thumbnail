@@ -15,11 +15,12 @@
 
     <application
         android:name="${applicationName}"
-        android:label="video_thumbnail_example"
+        android:label="video_thumbnail_gdx_plus example"
         android:usesCleartextTraffic="true"
         android:icon="@mipmap/ic_launcher">
         <activity
             android:name=".MainActivity"
+            android:exported="true"
             android:launchMode="singleTop"
             android:theme="@style/LaunchTheme"
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|layoutDirection|fontScale|screenLayout|density|uiMode"
