@@ -1,6 +1,6 @@
 name: video_thumbnail_gdx_plus
 description: A maintained Flutter plugin for creating image thumbnails from local video files or video URLs on Android and iOS.
-version: 0.5.8
+version: 0.5.9
 # Originally created by John Zhong and contributors. See NOTICE and LICENSE.
 homepage: https://gurwinderdevx.com/
 repository: https://github.com/47gurvinder/video_thumbnail

@@ -443,7 +443,7 @@ packages:
       path: ".."
       relative: true
     source: path
-    version: "0.5.8"
+    version: "0.5.9"
   vm_service:
     dependency: transitive
     description:

@@ -1,8 +1,10 @@
-#import "VideoThumbnailGdxPlusPlugin.h"
+#import "./include/video_thumbnail_gdx_plus/VideoThumbnailGdxPlusPlugin.h"
 #import <AVFoundation/AVFoundation.h>
 #import <UIKit/UIKit.h>
 
-#if __has_include("webp/decode.h") && __has_include("webp/encode.h") && __has_include("webp/demux.h") && __has_include("webp/mux.h")
+#if SWIFT_PACKAGE
+@import libwebp;
+#elif __has_include("webp/decode.h") && __has_include("webp/encode.h") && __has_include("webp/demux.h") && __has_include("webp/mux.h")
 #import "webp/decode.h"
 #import "webp/encode.h"
 #import "webp/demux.h"

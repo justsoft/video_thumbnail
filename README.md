@@ -28,7 +28,7 @@ Warning:
 Add [video_thumbnail_gdx_plus](https://pub.dev/packages/video_thumbnail_gdx_plus) as a dependency in your `pubspec.yaml` file.
 ```yaml
 dependencies:
-  video_thumbnail_gdx_plus: ^0.5.7
+  video_thumbnail_gdx_plus: ^0.5.9
 ```
 **import**
 ```dart

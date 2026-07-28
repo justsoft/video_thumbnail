@@ -5,6 +5,8 @@
 .pub/
 
 build/
+.build/
+.swiftpm/
 
 .idea/
 *.iml
